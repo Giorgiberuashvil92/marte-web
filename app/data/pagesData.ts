@@ -56,4 +56,11 @@ export const pagesData: PageData[] = [
     href: "/portal",
     isComingSoon: false,
   },
+  {
+    id: "business",
+    title: "ბიზნესისთვის",
+    description: "მართე ავტოპარკი: ჯარიმები, ხარჯები და სერვისის გეგმა ერთ გვერდზე",
+    href: "/business",
+    isComingSoon: false,
+  },
 ];
